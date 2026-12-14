@@ -1,0 +1,33 @@
+# Dataset (kept locally, excluded from GitHub)
+FER2013-Dataset/
+dataset/
+
+# Trained models and checkpoints (kept locally, excluded from GitHub)
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
