@@ -1,0 +1,75 @@
+{
+  "experiment_name": "data_augmentation",
+  "display_name": "Exp 3: Data Augmentation",
+  "checkpoint_path": "checkpoints/data_augmentation.pth",
+  "model_config": {
+    "architecture": "ExpressionCNN",
+    "num_classes": 7,
+    "use_batch_norm": false,
+    "dropout_conv": 0.0,
+    "dropout_fc": 0.0
+  },
+  "best_epoch": 29,
+  "total_epochs": 30,
+  "training_time_sec": 69.42,
+  "final_epoch_metrics": {
+    "train_loss": 0.757615,
+    "train_acc": 0.715113,
+    "val_loss": 1.155283,
+    "val_acc": 0.625218
+  },
+  "best_val_metrics": {
+    "val_loss": 1.063393,
+    "val_accuracy": 0.636015,
+    "macro_precision": 0.594783,
+    "macro_recall": 0.589459,
+    "macro_f1": 0.590202,
+    "weighted_precision": 0.636356,
+    "weighted_recall": 0.636015,
+    "weighted_f1": 0.634279
+  },
+  "per_class_metrics": {
+    "Angry": {
+      "precision": 0.598529,
+      "recall": 0.509387,
+      "f1": 0.550372,
+      "support": 799
+    },
+    "Disgust": {
+      "precision": 0.426829,
+      "recall": 0.402299,
+      "f1": 0.414201,
+      "support": 87
+    },
+    "Fear": {
+      "precision": 0.545455,
+      "recall": 0.453659,
+      "f1": 0.49534,
+      "support": 820
+    },
+    "Happy": {
+      "precision": 0.832879,
+      "recall": 0.846154,
+      "f1": 0.839464,
+      "support": 1443
+    },
+    "Sad": {
+      "precision": 0.480736,
+      "recall": 0.568323,
+      "f1": 0.520873,
+      "support": 966
+    },
+    "Surprise": {
+      "precision": 0.682471,
+      "recall": 0.749211,
+      "f1": 0.714286,
+      "support": 634
+    },
+    "Neutral": {
+      "precision": 0.596579,
+      "recall": 0.59718,
+      "f1": 0.59688,
+      "support": 993
+    }
+  }
+}
