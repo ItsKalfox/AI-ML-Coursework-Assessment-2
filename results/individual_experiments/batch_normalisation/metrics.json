@@ -1,0 +1,75 @@
+{
+  "experiment_name": "batch_normalisation",
+  "display_name": "Exp 1: Batch Normalisation",
+  "checkpoint_path": "checkpoints/batch_normalisation.pth",
+  "model_config": {
+    "architecture": "ExpressionCNN",
+    "num_classes": 7,
+    "use_batch_norm": true,
+    "dropout_conv": 0.0,
+    "dropout_fc": 0.0
+  },
+  "best_epoch": 27,
+  "total_epochs": 30,
+  "training_time_sec": 81.62,
+  "final_epoch_metrics": {
+    "train_loss": 0.059565,
+    "train_acc": 0.981016,
+    "val_loss": 2.54053,
+    "val_acc": 0.574364
+  },
+  "best_val_metrics": {
+    "val_loss": 2.417489,
+    "val_accuracy": 0.583072,
+    "macro_precision": 0.56038,
+    "macro_recall": 0.54174,
+    "macro_f1": 0.548984,
+    "weighted_precision": 0.582195,
+    "weighted_recall": 0.583072,
+    "weighted_f1": 0.581464
+  },
+  "per_class_metrics": {
+    "Angry": {
+      "precision": 0.45182,
+      "recall": 0.52816,
+      "f1": 0.487017,
+      "support": 799
+    },
+    "Disgust": {
+      "precision": 0.507463,
+      "recall": 0.390805,
+      "f1": 0.441558,
+      "support": 87
+    },
+    "Fear": {
+      "precision": 0.457698,
+      "recall": 0.402439,
+      "f1": 0.428293,
+      "support": 820
+    },
+    "Happy": {
+      "precision": 0.770847,
+      "recall": 0.813583,
+      "f1": 0.791639,
+      "support": 1443
+    },
+    "Sad": {
+      "precision": 0.449848,
+      "recall": 0.459627,
+      "f1": 0.454685,
+      "support": 966
+    },
+    "Surprise": {
+      "precision": 0.725293,
+      "recall": 0.682965,
+      "f1": 0.703493,
+      "support": 634
+    },
+    "Neutral": {
+      "precision": 0.559693,
+      "recall": 0.514602,
+      "f1": 0.536201,
+      "support": 993
+    }
+  }
+}
