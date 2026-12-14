@@ -1,0 +1,75 @@
+{
+  "experiment_name": "dropout",
+  "display_name": "Exp 2: Dropout",
+  "checkpoint_path": "checkpoints/dropout.pth",
+  "model_config": {
+    "architecture": "ExpressionCNN",
+    "num_classes": 7,
+    "use_batch_norm": false,
+    "dropout_conv": 0.25,
+    "dropout_fc": 0.5
+  },
+  "best_epoch": 28,
+  "total_epochs": 30,
+  "training_time_sec": 69.16,
+  "final_epoch_metrics": {
+    "train_loss": 0.617647,
+    "train_acc": 0.767667,
+    "val_loss": 1.322809,
+    "val_acc": 0.59683
+  },
+  "best_val_metrics": {
+    "val_loss": 1.250406,
+    "val_accuracy": 0.602229,
+    "macro_precision": 0.609157,
+    "macro_recall": 0.55653,
+    "macro_f1": 0.572561,
+    "weighted_precision": 0.600922,
+    "weighted_recall": 0.602229,
+    "weighted_f1": 0.598865
+  },
+  "per_class_metrics": {
+    "Angry": {
+      "precision": 0.510309,
+      "recall": 0.49562,
+      "f1": 0.502857,
+      "support": 799
+    },
+    "Disgust": {
+      "precision": 0.75,
+      "recall": 0.37931,
+      "f1": 0.503817,
+      "support": 87
+    },
+    "Fear": {
+      "precision": 0.487179,
+      "recall": 0.393902,
+      "f1": 0.435604,
+      "support": 820
+    },
+    "Happy": {
+      "precision": 0.788102,
+      "recall": 0.817048,
+      "f1": 0.802314,
+      "support": 1443
+    },
+    "Sad": {
+      "precision": 0.48172,
+      "recall": 0.463768,
+      "f1": 0.472574,
+      "support": 966
+    },
+    "Surprise": {
+      "precision": 0.731511,
+      "recall": 0.717666,
+      "f1": 0.724522,
+      "support": 634
+    },
+    "Neutral": {
+      "precision": 0.515277,
+      "recall": 0.628399,
+      "f1": 0.566243,
+      "support": 993
+    }
+  }
+}
