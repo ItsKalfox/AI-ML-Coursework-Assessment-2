@@ -53,9 +53,12 @@ class FaceDetector:
             return []
 
         gray = cv2.cvtColor(frame_bgr, cv2.COLOR_BGR2GRAY) if frame_bgr.ndim == 3 else frame_bgr
+        # Histogram equalisation improves Haar Cascade robustness under uneven indoor lighting
+        # (used ONLY for face detection; the raw grayscale ROI is passed to the CNN).
+        equalised = cv2.equalizeHist(gray)
 
         raw_faces = self.classifier.detectMultiScale(
-            gray,
+            equalised,
             scaleFactor=self.scale_factor,
             minNeighbors=self.min_neighbors,
             minSize=self.min_size,
@@ -68,3 +71,21 @@ class FaceDetector:
         boxes = [(int(x), int(y), int(w), int(h)) for (x, y, w, h) in raw_faces]
         boxes.sort(key=lambda b: b[2] * b[3], reverse=True)
         return boxes
+
+    @staticmethod
+    def extract_roi(
+        frame: np.ndarray,
+        box: Tuple[int, int, int, int],
+        padding_ratio: float = 0.0,
+    ) -> np.ndarray:
+        """Safely crop a face bounding box (x, y, w, h) clamped to frame boundaries."""
+        frame_h, frame_w = frame.shape[:2]
+        x, y, w, h = box
+        pad_x = int(w * padding_ratio)
+        pad_y = int(h * padding_ratio)
+
+        x1 = max(0, x - pad_x)
+        y1 = max(0, y - pad_y)
+        x2 = min(frame_w, x + w + pad_x)
+        y2 = min(frame_h, y + h + pad_y)
+        return frame[y1:y2, x1:x2]
