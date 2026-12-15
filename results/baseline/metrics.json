@@ -9,66 +9,66 @@
     "dropout_conv": 0.0,
     "dropout_fc": 0.0
   },
-  "best_epoch": 9,
+  "best_epoch": 11,
   "total_epochs": 30,
-  "training_time_sec": 138.51,
+  "training_time_sec": 4135.9,
   "final_epoch_metrics": {
-    "train_loss": 0.070577,
-    "train_acc": 0.977707,
-    "val_loss": 3.937266,
-    "val_acc": 0.568966
+    "train_loss": 0.047588,
+    "train_acc": 0.985109,
+    "val_loss": 3.779382,
+    "val_acc": 0.562173
   },
   "best_val_metrics": {
-    "val_loss": 2.043727,
-    "val_accuracy": 0.578892,
-    "macro_precision": 0.575401,
-    "macro_recall": 0.529421,
-    "macro_f1": 0.544576,
-    "weighted_precision": 0.573729,
-    "weighted_recall": 0.578892,
-    "weighted_f1": 0.574235
+    "val_loss": 2.447528,
+    "val_accuracy": 0.576454,
+    "macro_precision": 0.557562,
+    "macro_recall": 0.536086,
+    "macro_f1": 0.543798,
+    "weighted_precision": 0.573944,
+    "weighted_recall": 0.576454,
+    "weighted_f1": 0.573142
   },
   "per_class_metrics": {
     "Angry": {
-      "precision": 0.479082,
-      "recall": 0.444305,
-      "f1": 0.461039,
+      "precision": 0.539604,
+      "recall": 0.409262,
+      "f1": 0.46548,
       "support": 799
     },
     "Disgust": {
-      "precision": 0.652174,
-      "recall": 0.344828,
-      "f1": 0.451128,
+      "precision": 0.530303,
+      "recall": 0.402299,
+      "f1": 0.457516,
       "support": 87
     },
     "Fear": {
-      "precision": 0.447197,
-      "recall": 0.418293,
-      "f1": 0.432262,
+      "precision": 0.425061,
+      "recall": 0.421951,
+      "f1": 0.423501,
       "support": 820
     },
     "Happy": {
-      "precision": 0.742839,
-      "recall": 0.82675,
-      "f1": 0.782552,
+      "precision": 0.74904,
+      "recall": 0.810811,
+      "f1": 0.778702,
       "support": 1443
     },
     "Sad": {
-      "precision": 0.462329,
-      "recall": 0.419255,
-      "f1": 0.439739,
+      "precision": 0.43898,
+      "recall": 0.498965,
+      "f1": 0.467054,
       "support": 966
     },
     "Surprise": {
-      "precision": 0.740614,
-      "recall": 0.684543,
-      "f1": 0.711475,
+      "precision": 0.686822,
+      "recall": 0.698738,
+      "f1": 0.692729,
       "support": 634
     },
     "Neutral": {
-      "precision": 0.503571,
-      "recall": 0.567976,
-      "f1": 0.533838,
+      "precision": 0.533123,
+      "recall": 0.510574,
+      "f1": 0.521605,
       "support": 993
     }
   }
