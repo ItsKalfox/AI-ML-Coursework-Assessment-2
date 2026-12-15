@@ -61,3 +61,28 @@ class ExpressionClassifier:
         with torch.no_grad():
             dummy = torch.zeros((1, 1, 48, 48), dtype=torch.float32, device=self.device)
             _ = self.model(dummy)
+
+    def predict(self, face_roi: np.ndarray) -> Tuple[str, float, Dict[str, float]]:
+        """Classify a cropped face ROI into one of the seven visible facial expressions.
+
+        Returns
+        -------
+        predicted_label : str
+            Top predicted expression category (e.g. 'Happy').
+        confidence_pct : float
+            Softmax confidence percentage in [0.0, 100.0].
+        probabilities : Dict[str, float]
+            Per-class softmax probabilities in [0.0, 1.0] for all 7 classes.
+        """
+        tensor = preprocess_face_roi(face_roi, mean=self.norm_mean, std=self.norm_std)
+        tensor = tensor.to(self.device)
+
+        with torch.no_grad():
+            logits = self.model(tensor)
+            probs = torch.softmax(logits, dim=1)[0].cpu().numpy()
+
+        top_idx = int(np.argmax(probs))
+        predicted_label = self.class_names[top_idx]
+        confidence_pct = float(probs[top_idx] * 100.0)
+        prob_dict = {name: float(probs[i]) for i, name in enumerate(self.class_names)}
+        return predicted_label, confidence_pct, prob_dict
