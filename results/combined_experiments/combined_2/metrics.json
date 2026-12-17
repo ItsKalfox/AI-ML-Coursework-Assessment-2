@@ -1,0 +1,75 @@
+{
+  "experiment_name": "combined_2",
+  "display_name": "Combined 2 (All 5 Strategies)",
+  "checkpoint_path": "checkpoints/combined_2.pth",
+  "model_config": {
+    "architecture": "ExpressionCNN",
+    "num_classes": 7,
+    "use_batch_norm": true,
+    "dropout_conv": 0.25,
+    "dropout_fc": 0.5
+  },
+  "best_epoch": 28,
+  "total_epochs": 30,
+  "training_time_sec": 87.28,
+  "final_epoch_metrics": {
+    "train_loss": 1.223548,
+    "train_acc": 0.527496,
+    "val_loss": 1.159401,
+    "val_acc": 0.563915
+  },
+  "best_val_metrics": {
+    "val_loss": 1.094027,
+    "val_accuracy": 0.593521,
+    "macro_precision": 0.546711,
+    "macro_recall": 0.577186,
+    "macro_f1": 0.535522,
+    "weighted_precision": 0.609582,
+    "weighted_recall": 0.593521,
+    "weighted_f1": 0.588547
+  },
+  "per_class_metrics": {
+    "Angry": {
+      "precision": 0.6,
+      "recall": 0.394243,
+      "f1": 0.475831,
+      "support": 799
+    },
+    "Disgust": {
+      "precision": 0.218391,
+      "recall": 0.655172,
+      "f1": 0.327586,
+      "support": 87
+    },
+    "Fear": {
+      "precision": 0.525386,
+      "recall": 0.290244,
+      "f1": 0.37392,
+      "support": 820
+    },
+    "Happy": {
+      "precision": 0.821502,
+      "recall": 0.826057,
+      "f1": 0.823773,
+      "support": 1443
+    },
+    "Sad": {
+      "precision": 0.466667,
+      "recall": 0.485507,
+      "f1": 0.475901,
+      "support": 966
+    },
+    "Surprise": {
+      "precision": 0.701639,
+      "recall": 0.675079,
+      "f1": 0.688103,
+      "support": 634
+    },
+    "Neutral": {
+      "precision": 0.493389,
+      "recall": 0.713998,
+      "f1": 0.583539,
+      "support": 993
+    }
+  }
+}

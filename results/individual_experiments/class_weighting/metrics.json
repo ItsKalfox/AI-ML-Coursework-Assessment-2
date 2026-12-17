@@ -1,0 +1,75 @@
+{
+  "experiment_name": "class_weighting",
+  "display_name": "Exp 5: Class Weighting",
+  "checkpoint_path": "checkpoints/class_weighting.pth",
+  "model_config": {
+    "architecture": "ExpressionCNN",
+    "num_classes": 7,
+    "use_batch_norm": false,
+    "dropout_conv": 0.0,
+    "dropout_fc": 0.0
+  },
+  "best_epoch": 15,
+  "total_epochs": 30,
+  "training_time_sec": 65.35,
+  "final_epoch_metrics": {
+    "train_loss": 0.193691,
+    "train_acc": 0.933252,
+    "val_loss": 2.580148,
+    "val_acc": 0.529606
+  },
+  "best_val_metrics": {
+    "val_loss": 3.140448,
+    "val_accuracy": 0.562522,
+    "macro_precision": 0.540052,
+    "macro_recall": 0.532209,
+    "macro_f1": 0.533425,
+    "weighted_precision": 0.557969,
+    "weighted_recall": 0.562522,
+    "weighted_f1": 0.557683
+  },
+  "per_class_metrics": {
+    "Angry": {
+      "precision": 0.440133,
+      "recall": 0.496871,
+      "f1": 0.466784,
+      "support": 799
+    },
+    "Disgust": {
+      "precision": 0.506494,
+      "recall": 0.448276,
+      "f1": 0.47561,
+      "support": 87
+    },
+    "Fear": {
+      "precision": 0.487589,
+      "recall": 0.335366,
+      "f1": 0.397399,
+      "support": 820
+    },
+    "Happy": {
+      "precision": 0.731912,
+      "recall": 0.78517,
+      "f1": 0.757606,
+      "support": 1443
+    },
+    "Sad": {
+      "precision": 0.437243,
+      "recall": 0.439959,
+      "f1": 0.438596,
+      "support": 966
+    },
+    "Surprise": {
+      "precision": 0.665663,
+      "recall": 0.697161,
+      "f1": 0.681048,
+      "support": 634
+    },
+    "Neutral": {
+      "precision": 0.51133,
+      "recall": 0.522659,
+      "f1": 0.516932,
+      "support": 993
+    }
+  }
+}

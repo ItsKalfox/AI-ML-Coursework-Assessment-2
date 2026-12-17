@@ -1,0 +1,75 @@
+{
+  "experiment_name": "weight_decay",
+  "display_name": "Exp 4: Weight Decay",
+  "checkpoint_path": "checkpoints/weight_decay.pth",
+  "model_config": {
+    "architecture": "ExpressionCNN",
+    "num_classes": 7,
+    "use_batch_norm": false,
+    "dropout_conv": 0.0,
+    "dropout_fc": 0.0
+  },
+  "best_epoch": 8,
+  "total_epochs": 30,
+  "training_time_sec": 64.58,
+  "final_epoch_metrics": {
+    "train_loss": 0.113365,
+    "train_acc": 0.961466,
+    "val_loss": 2.585113,
+    "val_acc": 0.571752
+  },
+  "best_val_metrics": {
+    "val_loss": 1.236206,
+    "val_accuracy": 0.584639,
+    "macro_precision": 0.559673,
+    "macro_recall": 0.541665,
+    "macro_f1": 0.545983,
+    "weighted_precision": 0.580883,
+    "weighted_recall": 0.584639,
+    "weighted_f1": 0.578988
+  },
+  "per_class_metrics": {
+    "Angry": {
+      "precision": 0.525281,
+      "recall": 0.468085,
+      "f1": 0.495036,
+      "support": 799
+    },
+    "Disgust": {
+      "precision": 0.515625,
+      "recall": 0.37931,
+      "f1": 0.437086,
+      "support": 87
+    },
+    "Fear": {
+      "precision": 0.465082,
+      "recall": 0.381707,
+      "f1": 0.41929,
+      "support": 820
+    },
+    "Happy": {
+      "precision": 0.745603,
+      "recall": 0.822592,
+      "f1": 0.782208,
+      "support": 1443
+    },
+    "Sad": {
+      "precision": 0.439355,
+      "recall": 0.536232,
+      "f1": 0.482984,
+      "support": 966
+    },
+    "Surprise": {
+      "precision": 0.63786,
+      "recall": 0.733438,
+      "f1": 0.682318,
+      "support": 634
+    },
+    "Neutral": {
+      "precision": 0.588903,
+      "recall": 0.470292,
+      "f1": 0.522956,
+      "support": 993
+    }
+  }
+}

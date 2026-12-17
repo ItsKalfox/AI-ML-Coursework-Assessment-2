@@ -1,0 +1,9 @@
+Model,Short,Best Epoch,Validation Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1 (%),Validation Loss,Ep30 Train Acc (%),Ep30 Val Acc (%),Ep30 Gap (pp),Training Time (s)
+Baseline CNN,Baseline,6,58.27,56.69,54.43,55.1,1.2966,97.64,56.79,40.84,141.8
+Exp 1: Batch Normalisation,Batch Norm,17,58.08,58.38,54.19,55.12,2.282,98.61,57.28,41.33,77.38
+Exp 2: Dropout,Dropout,24,60.57,61.41,54.87,56.5,1.2452,76.24,59.86,16.38,65.73
+Exp 3: Data Augmentation,Data Aug,25,64.12,61.01,59.65,60.04,1.0528,71.43,63.72,7.71,71.16
+Exp 4: Weight Decay,Weight Decay,8,58.46,55.97,54.17,54.6,1.2362,96.15,57.18,38.97,64.58
+Exp 5: Class Weighting,Class Weight,15,56.25,54.01,53.22,53.34,3.1404,93.33,52.96,40.36,65.35
+Combined 1 (BN + Dropout + Aug),Combined 1,30,63.72,63.32,57.44,58.05,0.9991,61.17,63.72,-2.55,90.66
+Combined 2 (All 5 Strategies),Combined 2,28,59.35,54.67,57.72,53.55,1.094,52.75,56.39,-3.64,87.28

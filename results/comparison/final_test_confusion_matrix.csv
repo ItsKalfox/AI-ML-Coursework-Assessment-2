@@ -1,0 +1,8 @@
+,Pred_Angry,Pred_Disgust,Pred_Fear,Pred_Happy,Pred_Sad,Pred_Surprise,Pred_Neutral
+True_Angry,529,7,48,50,103,35,186
+True_Disgust,48,27,5,10,9,5,7
+True_Fear,140,4,274,58,218,143,187
+True_Happy,33,1,24,1557,24,48,87
+True_Sad,120,1,73,102,549,34,368
+True_Surprise,20,1,47,48,7,673,35
+True_Neutral,51,0,30,85,130,23,914

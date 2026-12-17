@@ -2,12 +2,13 @@
 FER2013-Dataset/
 dataset/
 
-# Trained models and checkpoints (kept locally, excluded from GitHub)
-checkpoints/
+# Trained models and checkpoints (keep only best_model.pth in Git for direct app execution)
+checkpoints/*
 *.pth
 *.pt
 *.ckpt
 *.onnx
+!checkpoints/best_model.pth
 
 # Python cache
 __pycache__/
@@ -21,6 +22,9 @@ __pycache__/
 venv/
 .venv/
 env/
+
+# Local report draft (kept locally only, excluded from GitHub)
+report.md
 
 # Temporary files
 *.tmp

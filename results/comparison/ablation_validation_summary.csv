@@ -1,0 +1,9 @@
+Model,Best Epoch,Validation Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1 (%),Validation Loss,Ep30 Gap (pp)
+Baseline CNN,6,58.27,56.69,54.43,55.1,1.2966,40.84
+Exp 1: Batch Normalisation,17,58.08,58.38,54.19,55.12,2.282,41.33
+Exp 2: Dropout,24,60.57,61.41,54.87,56.5,1.2452,16.38
+Exp 3: Data Augmentation,25,64.12,61.01,59.65,60.04,1.0528,7.71
+Exp 4: Weight Decay,8,58.46,55.97,54.17,54.6,1.2362,38.97
+Exp 5: Class Weighting,15,56.25,54.01,53.22,53.34,3.1404,40.36
+Combined 1 (BN + Dropout + Aug),30,63.72,63.32,57.44,58.05,0.9991,-2.55
+Combined 2 (All 5 Strategies),28,59.35,54.67,57.72,53.55,1.094,-3.64
